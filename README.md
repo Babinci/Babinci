@@ -7,6 +7,7 @@ on Linux. I build with Claude and publish what I learn, including the skills I u
 and patches are welcome.
 
 **Audio**
+- [rec_booth](https://github.com/Babinci/rec_booth): Android app for recording vocals over a beat, in the background, with no network permission (Apache-2.0)
 - [vocal-prep](https://github.com/Babinci/vocal-prep): offline clean-up of phone-recorded vocals (beat bleed, room, noise) with a public CC0 benchmark (Apache-2.0), plus the optional [vocal-prep-anvuew](https://github.com/Babinci/vocal-prep-anvuew) dereverb plugin (GPL-3.0)
 - [reaper-audio-tools](https://github.com/Babinci/reaper-audio-tools): REAPER scripts and controller mappings via ReaPack (MIT)
 - [slicelab](https://github.com/Babinci/slicelab): Linux VST3 stem sampler (AGPL-3.0)
